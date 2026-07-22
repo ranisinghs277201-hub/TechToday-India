@@ -1,0 +1,8 @@
+{
+  "name": "TechToday India",
+  "description": "A modern, responsive AI and technology news portal styled with bold red/black accents, featuring breaking news, video embeds, and trending stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
